@@ -225,8 +225,8 @@ PAGES = [
 },
 {
  "slug": "packing-and-unpacking",
- "title": "Packing Services in Knoxville, TN | Professional Packers | Angry Ducks Moving",
- "meta": "Packing services in Knoxville, TN — professional packers for kitchens, fragiles, and whole homes, plus unpacking and debris removal. Call (865) 936-3891.",
+ "title": "Knoxville Packing Services | Professional Packers in Knoxville, TN | Angry Ducks Moving",
+ "meta": "Knoxville packing services by Angry Ducks Moving — professional packers for kitchens, fragiles, and whole homes, plus unpacking and debris removal. Call or text (865) 936-3891.",
  "canonical": BASE + "/packing-and-unpacking/",
  "crumb": "Packing & Unpacking",
  "h1": "Packing and Unpacking Services in Knoxville, TN",

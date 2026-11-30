@@ -362,7 +362,7 @@ PAGES = [
  "meta": "Furniture movers in Seymour, TN — single pieces to full households, plus full-service moves, labor-only help & packing from Angry Ducks Moving, serving Seymour, South Knoxville & Sevier County. Call (865) 936-3891.",
  "canonical": BASE + "/movers-seymour-tn/",
  "crumb": "Movers in Seymour",
- "h1": "Movers in Seymour, TN",
+ "h1": "Furniture Movers in Seymour, TN",
  "area_served": "Seymour, TN",
  "intro": "Seymour sits along the Chapman Highway corridor between Knoxville and the Smokies — a community of long-time farm families, new subdivisions, and commuters who want space without giving up the city. Angry Ducks Moving serves Seymour with full-service residential moves, labor-only loading help for rental trucks and containers, packing services, and furniture assembly, from the older homes off Chapman Highway to the new builds spreading toward Sevier County.",
  "sections": [
@@ -378,6 +378,8 @@ PAGES = [
   ("Labor-Only Help and Straightforward Pricing", [
    "Seymour is a do-it-yourself kind of community, and labor-only help is one of our most-booked job types here. Rent the truck or container — U-Haul, Penske, PODS, U-Box — and we'll load it the way professionals do: heavy furniture as the base layer, boxes stacked by weight, everything strapped and padded so the drive survives the trip across town or across the state.",
    "Standard Angry Ducks rates apply: 2 movers + truck $140/hr, 3 movers $195/hr, 4 movers $250/hr plus a one-hour service fee; labor-only crews from $100/hr with a two-hour minimum. Licensed and insured, open Monday–Saturday 7 AM–8 PM, closed Sundays. Call (865) 936-3891 for a straight answer on crew size and timing, or get an instant quote from Sarge on our homepage."]),
+  ("Seymour at a Glance", [
+   "Seymour is one of the fastest-growing communities on the south side of the Knoxville metro — 14,705 people in the 2020 Census, up to an estimated 16,216 in the 2020–2024 survey, roughly a 10% rise driven by the new subdivisions spreading off Boyds Creek and the Chapman Highway corridor — and the moves we see most are Knoxville families trading city lots for county space, new-home buyers moving into the subdivisions filling in toward Sevier County, and renters in the townhome and apartment communities along Chapman Highway: 77.5% of homes here are owner-occupied, the median home value is $308,100, the median household income is $82,855, and the median gross rent is $1,515. Peak season here is May through August, when weekends book up two to three weeks out. Figures: U.S. Census Bureau QuickFacts, Seymour CDP, Tennessee (American Community Survey 2020–2024 5-year estimates)."]),
  ],
  "faqs": [
   ("Do you serve Seymour and South Knoxville?", "Yes — Seymour, South Knoxville, and the Chapman Highway corridor are regular service areas, along with Sevier County communities toward Sevierville."),
@@ -386,6 +388,7 @@ PAGES = [
   ("Do you handle homes with long driveways or acreage?", "Yes — long carries, gravel drives, and hillside properties are common in Seymour, and we plan the staging and carry before the first box moves."),
   ("Do you move heavy furniture in Seymour — pianos, gun safes, big dressers?", "Yes — heavy furniture is our everyday work in Seymour: pianos, gun safes, solid-wood dressers and armoires, sectionals and appliances. We bring the equipment (dollies, straps, pads), disassemble and reassemble when a piece needs it, and plan the carry for long driveways, gravel, and hillside homes before the first box moves. Full-service runs $140/hr for two movers plus the truck, with a one-hour service fee."),
   ("Can you move a single piece of furniture in Seymour?", "Yes — single-piece furniture moves are regular work for us in Seymour: a sofa delivered from a Knoxville furniture store and placed in the living room, a piano moved across the house, a gun safe brought in from the garage. We pad and wrap the piece, plan the carry for stairs, gravel, or tight turns, and set it exactly where you want it. A two-mover crew with our truck runs $140/hr plus the one-hour service fee; if you already have a truck, labor-only help starts at $100/hr with a two-hour minimum."),
+  ("How far ahead should I book a move in Seymour?", "A week or two ahead gives you the best shot at your first-choice day, and we work Monday through Saturday, 7 AM to 8 PM. May through August weekends book up two to three weeks out, especially around the new subdivisions off Boyds Creek — call or text (865) 936-3891 and we will tell you straight what is open."),
  ],
  "related": [("Local Moving", "/local-moving/"), ("Piano &amp; Heavy-Item Moving", "/piano-heavy-item-moving/"), ("Labor-Only Moving", "/labor-only-moving/"), ("Movers in Maryville", "/movers-maryville-tn/"), ("Movers in Lenoir City", "/movers-lenoir-city-tn/"), ("Movers in Sevierville", "/movers-sevierville-tn/")],
 },

@@ -137,7 +137,7 @@ def render(page):
                             phone=PHONE, phone_href=PHONE_HREF, schema=schema)
     for h2, paras in page["sections"]:
         html += SECTION_TMPL.format(h2=h2, paras="\n".join(
-            f'            <p class="text-tactical-muted leading-relaxed">{p}</p>' for p in paras))
+            p if p.lstrip().startswith("<") else f'            <p class="text-tactical-muted leading-relaxed">{p}</p>' for p in paras))
     faq_items = "\n".join(
         f'''            <div class="border-b border-slate-800 pb-4">
                 <h3 class="font-bold text-white text-sm uppercase tracking-wide">{q}</h3>
@@ -150,6 +150,36 @@ def render(page):
     html += RELATED_TMPL.format(links=links)
     html += FOOT_TMPL.format(phone=PHONE, phone_href=PHONE_HREF)
     return html
+
+# Shared cost-by-home-size table (hourly rates only — never totals).
+# Rendered raw inside a section: render() passes strings starting with "<" through verbatim.
+COST_TABLE_HTML = """            <div class="overflow-x-auto">
+            <table class="w-full text-sm text-left">
+                <thead>
+                    <tr class="border-b border-slate-700 text-white">
+                        <th class="py-2 pr-4 font-bold uppercase tracking-wide text-xs">Home size</th>
+                        <th class="py-2 pr-4 font-bold uppercase tracking-wide text-xs">Recommended crew</th>
+                        <th class="py-2 pr-4 font-bold uppercase tracking-wide text-xs">Typical hours</th>
+                        <th class="py-2 font-bold uppercase tracking-wide text-xs">Hourly rate</th>
+                    </tr>
+                </thead>
+                <tbody class="text-tactical-muted">
+                    <tr class="border-b border-slate-800"><td class="py-2 pr-4">Studio / 1-bedroom apartment</td><td class="py-2 pr-4">2 movers + truck</td><td class="py-2 pr-4">3–4 hours</td><td class="py-2">$140/hr</td></tr>
+                    <tr class="border-b border-slate-800"><td class="py-2 pr-4">2-bedroom home</td><td class="py-2 pr-4">3 movers + truck</td><td class="py-2 pr-4">4–6 hours</td><td class="py-2">$195/hr</td></tr>
+                    <tr class="border-b border-slate-800"><td class="py-2 pr-4">3-bedroom house</td><td class="py-2 pr-4">3–4 movers + truck</td><td class="py-2 pr-4">6–9 hours</td><td class="py-2">$195–$250/hr</td></tr>
+                    <tr><td class="py-2 pr-4">4+ bedroom / large house</td><td class="py-2 pr-4">4 movers + truck</td><td class="py-2 pr-4">8+ hours</td><td class="py-2">$250/hr</td></tr>
+                </tbody>
+            </table>
+            </div>"""
+
+# Farragut at-a-glance stat cards (hand-added to the committed page; kept here
+# so regeneration reproduces them). Rendered raw like COST_TABLE_HTML.
+FARRAGUT_STATS_HTML = """            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                <div class="bg-slate-950 border border-slate-700 rounded-xl p-4 text-center"><p class="text-2xl font-black text-tactical-accent">25,121</p><p class="text-xs text-tactical-muted uppercase tracking-wide mt-1">Population (July 2025 est.)</p></div>
+                <div class="bg-slate-950 border border-slate-700 rounded-xl p-4 text-center"><p class="text-2xl font-black text-tactical-accent">$583,400</p><p class="text-xs text-tactical-muted uppercase tracking-wide mt-1">Median home value</p></div>
+                <div class="bg-slate-950 border border-slate-700 rounded-xl p-4 text-center"><p class="text-2xl font-black text-tactical-accent">84.7%</p><p class="text-xs text-tactical-muted uppercase tracking-wide mt-1">Homes owner-occupied</p></div>
+                <div class="bg-slate-950 border border-slate-700 rounded-xl p-4 text-center"><p class="text-2xl font-black text-tactical-accent">$1,966</p><p class="text-xs text-tactical-muted uppercase tracking-wide mt-1">Median monthly rent</p></div>
+            </div>"""
 
 PAGES = [
 {
@@ -177,8 +207,8 @@ PAGES = [
    "Be wary of quotes that sound too cheap to be real. Some movers advertise a low hourly rate, then add truck fees, stair fees, fuel surcharges, and equipment charges on moving day. Our one-hour service fee covers the truck, fuel, pads, and equipment — that's the whole picture, stated up front."]),
   ("Local Moving Cost by Home Size", [
    "Every home moves differently, but the math is the same every time: the hourly rate for your crew, times the actual hours on the clock, plus the one-hour service fee. Time is billed in 15-minute increments after the first hour, so you pay for the time your move actually takes — not a rounded-up day rate.",
-   "A studio or one-bedroom apartment usually takes a two-mover crew 3–4 hours at $140/hr. A two-bedroom home runs 4–6 hours with three movers at $195/hr. A three-bedroom house takes 6–9 hours with three or four movers at $195–$250/hr, and a four-plus bedroom or large house needs four movers at $250/hr for 8 or more hours.",
-   "Typical hours are a guide, not a quote — stairs, long carries, and how much is packed and ready move the clock either way. Call (865) 936-3891 with your home size and addresses and we'll recommend the crew and lock in the rate before moving day. Packing bills at the same crew rate as moving, and materials are billed only for what is used."]),
+   COST_TABLE_HTML,
+   "Typical hours are a guide, not a quote — stairs, long carries, and how much is packed and ready move the clock either way. Call <a href=\"tel:8659363891\" class=\"text-tactical-accent hover:underline\">(865) 936-3891</a> with your home size and addresses and we'll recommend the crew and lock in the rate before moving day. Packing bills at the same crew rate as moving, and materials are billed only for what is used."]),
  ],
  "faqs": [
   ("How much do local movers cost in Knoxville?", "Angry Ducks Moving charges $140/hr for 2 movers plus a truck, $195/hr for 3 movers, and $250/hr for 4 movers, plus a one-hour service fee. Most local moves take 3–9 hours depending on home size."),
@@ -305,12 +335,17 @@ PAGES = [
   ("Services Available in Farragut", [
    "Everything we offer in Knoxville is available in Farragut: full-service residential moving, labor-only loading and unloading, packing and unpacking, furniture assembly and disassembly, heavy-item moves (safes, pianos, pool tables), in-home furniture rearranging, and same-day moving help when crews are open.",
    "Rates are the same as Knoxville: 2 movers + truck $140/hr, 3 movers $195/hr, 4 movers $250/hr plus a one-hour service fee; labor-only from $100/hr with a two-hour minimum. Call (865) 936-3891 — a human answers, and we'll give you a straight recommendation, not a phone tree."]),
-  ("Farragut at a Glance", [
-   "Farragut keeps growing — up from 23,506 people in the 2020 Census to an estimated 25,121 in July 2025 — and most of that growth is families buying homes: 84.7% of homes here are owner-occupied, the median home value is $583,400, and the median household income is about $142,093. The moves we see most are families upsizing or downsizing within the Farragut school zones, plus new-home closings along the Concord corridor and furniture deliveries from the Turkey Creek stores. Peak season here is May through August, when weekends book up two to three weeks out. Figures: U.S. Census Bureau QuickFacts, Farragut town, Tennessee."]),
+  ("Farragut Moving Cost by Home Size", [
+   "Farragut homes run bigger than the Knoxville average, so most of our work here lands in the three- and four-bedroom rows of the table — and that is exactly where a bigger crew earns its keep. A four-mover crew at $250/hr costs more per hour than two movers at $140/hr, but on a large Farragut house with stairs and long carries it usually finishes in a single day instead of bleeding into a second, and the total time on the clock is what decides your bill.",
+   COST_TABLE_HTML,
+   "Typical hours are a guide, not a quote — stairs, long driveways, HOA truck rules, and how much is packed and ready move the clock either way. Your total is the crew's hourly rate times the actual hours on the clock, plus the one-hour service fee covering the truck, fuel, pads, and equipment, billed in 15-minute increments after the first hour. Call <a href=\"tel:8659363891\" class=\"text-tactical-accent hover:underline\">(865) 936-3891</a> with your home size and addresses and we'll recommend the crew and lock in the rate before moving day."]),
   ("Farragut Neighborhoods, Routes, and Moving-Day Logistics", [
    "Farragut isn't one kind of move — it's several. The established subdivisions off Kingston Pike and Campbell Station Road bring long driveways, cul-de-sacs, and HOA rules about where a box truck can park; Fox Den and the neighborhoods around the golf course mean gated entries and wide lots with long carries; the townhomes and condos near Turkey Creek bring stairs, elevators, and shared parking; and the newer builds out toward Concord and the west end bring fresh driveways that can't take a heavy truck yet. Our crews ask which neighborhood you're in before moving day so the truck parks right and the carry is planned, not discovered.",
    "Getting here is part of the job. Kingston Pike (U.S. 70) is the spine through Farragut, with Campbell Station Road and Lovell Road carrying crews north and south; I-40/I-75 handles the Knoxville runs, and Pellissippi Parkway (I-140) connects to Hardin Valley and Oak Ridge. We schedule around Turkey Creek shopping traffic on weekends and the school rush around Farragut High, Middle, and Intermediate — and if your subdivision has a gate code or a truck-parking rule, tell us at booking so the crew isn't sorting it out at the gate.",
    "The pattern of Farragut work is steady: families moving a few miles within the same school zones, upsizing or downsizing without leaving town; furniture deliveries from the Turkey Creek stores; and storage-unit moves along Kingston Pike for families between closings. Same-day labor-only unloads happen here too — a rental truck arrives, our crew unloads it room by room, and the day is done. Whatever the shape of your move, the deal is the same: licensed and insured crews, posted hourly rates, and a straight answer on timing when you call."]),
+  ("Farragut at a Glance", [
+   FARRAGUT_STATS_HTML,
+   "Farragut keeps growing — up from 23,506 people in the 2020 Census to an estimated 25,121 in July 2025 — and most of that growth is families buying homes: 84.7% of homes here are owner-occupied, the median home value is $583,400, and the median household income is about $142,093. The moves we see most are families upsizing or downsizing within the Farragut school zones, plus new-home closings along the Concord corridor and furniture deliveries from the Turkey Creek stores. Peak season here is May through August, when weekends book up two to three weeks out. Figures: U.S. Census Bureau QuickFacts, Farragut town, Tennessee."]),
  ],
  "faqs": [
   ("Do you serve the Turkey Creek area?", "Yes — Farragut, Turkey Creek, and all surrounding West Knoxville communities are core service areas for us."),
@@ -320,6 +355,7 @@ PAGES = [
   ("What do Farragut HOAs require for moving trucks?", "It varies by subdivision \u2014 some restrict street parking for box trucks or require advance notice to the HOA. Tell us your subdivision and any rules you know when you book, and we will plan staging, arrival time, and truck placement around them so the move does not stall on move day."),
   ("Do you deliver and set up furniture bought in Turkey Creek?", "Yes. We pick up furniture from Turkey Creek stores, deliver it to your Farragut home, place it in the room, assemble it, and take the packaging with us. It is the same white-glove handling we use on full moves, for a single piece or a whole room."),
   ("Can you move a single piece of furniture in Farragut?", "Yes. Single pieces are a regular Farragut job — one sofa, a bedroom set, a dining table from a Turkey Creek store. Two movers plus the truck ($140/hr) covers most single-piece moves, with padding, wrapping, and placement in the room. Tell us the piece and the stairs when you call and we will confirm the crew."),
+  ("How much does a move in Farragut cost?", "Our published rates are $140/hr for 2 movers plus a truck, $195/hr for 3 movers, and $250/hr for 4 movers, plus a one-hour service fee. Most Farragut homes are 3–4 bedrooms, so a three- or four-mover crew running 6–9 hours is typical — your total is the hourly rate times the actual hours on the clock, billed in 15-minute increments after the first hour."),
   ("When should I book a move in Farragut, TN?", "Book as early as you can for May through August, when moving weekends in Farragut fill up two to three weeks out — especially around school-year transitions, when families time moves to stay in the Farragut school zones. Outside peak season, a few days' notice is usually enough, and same-day labor-only help is often available. Fridays and Saturdays go first year-round, so a weekday move is the easiest way to get your first-choice date. Turkey Creek furniture deliveries can usually be scheduled within a day or two."),
  ],
  "related": [("Local Moving", "/local-moving/"), ("Labor-Only Moving", "/labor-only-moving/"), ("Movers in Bearden", "/movers-bearden-tn/"), ("Movers in Oak Ridge", "/movers-oak-ridge-tn/")],

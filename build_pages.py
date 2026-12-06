@@ -181,6 +181,15 @@ FARRAGUT_STATS_HTML = """            <div class="grid grid-cols-2 md:grid-cols-4
                 <div class="bg-slate-950 border border-slate-700 rounded-xl p-4 text-center"><p class="text-2xl font-black text-tactical-accent">$1,966</p><p class="text-xs text-tactical-muted uppercase tracking-wide mt-1">Median monthly rent</p></div>
             </div>"""
 
+# Maryville at-a-glance stat cards (hand-added to the committed page; kept here
+# so regeneration reproduces them). Rendered raw like COST_TABLE_HTML.
+MARYVILLE_STATS_HTML = """            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                <div class="bg-slate-950 border border-slate-700 rounded-xl p-4 text-center"><p class="text-2xl font-black text-tactical-accent">32,442</p><p class="text-xs text-tactical-muted uppercase tracking-wide mt-1">Population (July 2025 est.)</p></div>
+                <div class="bg-slate-950 border border-slate-700 rounded-xl p-4 text-center"><p class="text-2xl font-black text-tactical-accent">$358,100</p><p class="text-xs text-tactical-muted uppercase tracking-wide mt-1">Median home value</p></div>
+                <div class="bg-slate-950 border border-slate-700 rounded-xl p-4 text-center"><p class="text-2xl font-black text-tactical-accent">67.5%</p><p class="text-xs text-tactical-muted uppercase tracking-wide mt-1">Homes owner-occupied</p></div>
+                <div class="bg-slate-950 border border-slate-700 rounded-xl p-4 text-center"><p class="text-2xl font-black text-tactical-accent">$1,157</p><p class="text-xs text-tactical-muted uppercase tracking-wide mt-1">Median monthly rent</p></div>
+            </div>"""
+
 PAGES = [
 {
  "slug": "local-moving",
@@ -379,10 +388,17 @@ PAGES = [
   ("Packing, Assembly, and the Rest", [
    "Full packing services, partial packing (kitchens and fragiles are the popular choice), unpacking with debris removal, furniture disassembly and reassembly, and in-home moves — rearranging, or moving single heavy pieces like safes and pianos — are all available in Maryville and Alcoa.",
    "We're licensed and insured, open Monday–Saturday 7 AM–8 PM, and closed Sundays. Get a fast quote from Sarge on our homepage or just call (865) 936-3891 and talk to a person who'll give you a straight answer."]),
+  ("Maryville Moving Cost by Home Size", [
+   "Most of our Maryville work lands in the two- and three-bedroom rows of the table — apartments and townhomes around Alcoa, family homes in the new south-side subdivisions, and the older houses near downtown and Maryville College. A bigger crew costs more per hour, but on a full house with stairs, a long gravel drive, and a lot of volume it usually finishes the same day instead of bleeding into a second — and the total time on the clock is what decides your bill.",
+   COST_TABLE_HTML,
+   "Typical hours are a guide, not a quote — stairs, long gravel drives, HOA truck rules, and how much is packed and ready move the clock either way. Your total is the crew's hourly rate times the actual hours on the clock, plus the one-hour service fee covering the truck, fuel, pads, and equipment, billed in 15-minute increments after the first hour. Call <a href=\"tel:8659363891\" class=\"text-tactical-accent hover:underline\">(865) 936-3891</a> with your home size and addresses and we'll recommend the crew and lock in the rate before moving day."]),
   ("Maryville Neighborhoods, Routes, and Moving-Day Logistics", [
    "Maryville isn't one kind of move — it's several. The older homes near downtown and Maryville College sit on narrow streets with tight turns and plaster walls that need padding; the new subdivisions on the south and east sides bring full houses, cul-de-sacs, and HOA rules about where a truck can park; and the apartments and townhomes around Alcoa and the airport corridor mean stairs, elevators, and shared parking lots. Our crews ask which neighborhood you're in before moving day so the truck parks right and the carry is planned, not discovered.",
    "Getting here is part of the job. Most Maryville moves come down Alcoa Highway (U.S. 129) from Knoxville, and U.S. 411 carries crews through town toward Greenback and Vonore; moves to Louisville, Rockford, or Townsend run the county roads off those two corridors. We schedule around Alcoa Highway rush traffic and school hours, and if your place sits near McGhee Tyson Airport or Blount Memorial Hospital, tell us at booking — we plan arrival windows around the traffic those areas draw.",
    "The pattern of Blount County work is steady: families trading Knoxville for Maryville space, moves within the county as people upsize or downsize, and Maryville College students turning over apartments at semester breaks. Same-day labor-only unloads are common here — a rental truck arrives, our crew unloads it room by room, and the day is done. Whatever the shape of your move, the deal is the same: licensed and insured crews, posted hourly rates, and a straight answer on timing when you call."]),
+  ("Maryville at a Glance", [
+   MARYVILLE_STATS_HTML,
+   "Maryville keeps growing — up from 31,907 people in the 2020 Census — and most of that growth is families buying homes: two-thirds of homes here are owner-occupied, and the median household income is about $81,963. The employers driving the moves are familiar names around Blount County: Blount Memorial Hospital, Maryville College, Denso, and Clayton Homes. Peak season here is May through August, when weekends book up two to three weeks out. Figures: U.S. Census Bureau QuickFacts, Maryville city, Tennessee."]),
  ],
  "faqs": [
   ("Do you move between Knoxville and Maryville?", "Constantly — Knoxville-to-Maryville is one of our most common routes, and we serve both directions plus Alcoa and all of Blount County."),
@@ -394,6 +410,7 @@ PAGES = [
   ("Can you do a same-day move in Maryville?", "Often, yes — call (865) 936-3891 as early in the day as you can and we'll tell you straight whether a crew is free. Same-day works best for smaller loads and labor-only unloads; full-house moves are better booked a few days out, especially on Fridays and Saturdays. We're open Monday–Saturday 7 AM–8 PM."),
   ("How much do movers cost in Maryville, TN?", "Full-service moves run $140 an hour for two movers plus the truck, $195 for three, and $250 for four, plus a one-hour service fee. Labor-only help is $100 an hour for two movers with a two-hour minimum. Jobs are billed in 15-minute increments after the first hour, so you pay for the time we actually work."),
   ("What should I tell you about my Maryville street or driveway before moving day?", "The street, the driveway, and the parking. Narrow downtown streets, long gravel drives on county properties, steep driveways in the hillside neighborhoods, and HOA truck-parking rules in newer subdivisions all change how we stage the job. Tell us when you book and we'll arrive with the right truck and the right plan — and if your building needs a certificate of insurance, we can arrange one before moving day."),
+  ("When should I book a move in Maryville, TN?", "Book as early as you can for May through August, when moving weekends in Blount County fill up two to three weeks out. Outside peak season, a few days' notice is usually enough, and same-day labor-only help is often available. Fridays and Saturdays go first year-round, so a weekday move is the easiest way to get your first-choice date."),
  ],
  "related": [("Local Moving", "/local-moving/"), ("Packing & Unpacking", "/packing-and-unpacking/"), ("Labor-Only Moving", "/labor-only-moving/"), ("Loading & Unloading", "/loading-unloading/"), ("Movers in Alcoa", "/movers-alcoa-tn/"), ("Movers in Farragut", "/movers-farragut-tn/"), ("Movers in Seymour", "/movers-seymour-tn/")],
 },

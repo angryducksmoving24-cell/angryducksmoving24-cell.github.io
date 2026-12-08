@@ -190,6 +190,88 @@ MARYVILLE_STATS_HTML = """            <div class="grid grid-cols-2 md:grid-cols-
                 <div class="bg-slate-950 border border-slate-700 rounded-xl p-4 text-center"><p class="text-2xl font-black text-tactical-accent">$1,157</p><p class="text-xs text-tactical-muted uppercase tracking-wide mt-1">Median monthly rent</p></div>
             </div>"""
 
+# Seymour at-a-glance stat cards (hand-added to the committed page; kept here
+# so regeneration reproduces them). Rendered raw like COST_TABLE_HTML.
+SEYMOUR_STATS_HTML = """            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                <div class="bg-slate-950 border border-slate-700 rounded-xl p-4 text-center"><p class="text-2xl font-black text-tactical-accent">14,705</p><p class="text-xs text-tactical-muted uppercase tracking-wide mt-1">Population (2020 Census)</p></div>
+                <div class="bg-slate-950 border border-slate-700 rounded-xl p-4 text-center"><p class="text-2xl font-black text-tactical-accent">77.5%</p><p class="text-xs text-tactical-muted uppercase tracking-wide mt-1">Homes owner-occupied</p></div>
+                <div class="bg-slate-950 border border-slate-700 rounded-xl p-4 text-center"><p class="text-2xl font-black text-tactical-accent">$308,100</p><p class="text-xs text-tactical-muted uppercase tracking-wide mt-1">Median home value</p></div>
+                <div class="bg-slate-950 border border-slate-700 rounded-xl p-4 text-center"><p class="text-2xl font-black text-tactical-accent">$82,855</p><p class="text-xs text-tactical-muted uppercase tracking-wide mt-1">Median household income</p></div>
+            </div>"""
+
+
+# Alcoa at-a-glance stat cards (hand-added to the committed page; kept here
+# so regeneration reproduces them). Rendered raw like COST_TABLE_HTML.
+ALCOA_STATS_HTML = """            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                <div class="bg-slate-950 border border-slate-700 rounded-xl p-4 text-center"><p class="text-2xl font-black text-tactical-accent">10,978</p><p class="text-xs text-tactical-muted uppercase tracking-wide mt-1">Population (2020 Census)</p></div>
+                <div class="bg-slate-950 border border-slate-700 rounded-xl p-4 text-center"><p class="text-2xl font-black text-tactical-accent">66.6%</p><p class="text-xs text-tactical-muted uppercase tracking-wide mt-1">Homes owner-occupied</p></div>
+                <div class="bg-slate-950 border border-slate-700 rounded-xl p-4 text-center"><p class="text-2xl font-black text-tactical-accent">$277,100</p><p class="text-xs text-tactical-muted uppercase tracking-wide mt-1">Median home value</p></div>
+                <div class="bg-slate-950 border border-slate-700 rounded-xl p-4 text-center"><p class="text-2xl font-black text-tactical-accent">$65,714</p><p class="text-xs text-tactical-muted uppercase tracking-wide mt-1">Median household income</p></div>
+            </div>"""
+
+# Clinton at-a-glance stat cards (hand-added to the committed page; kept here
+# so regeneration reproduces them). Rendered raw like COST_TABLE_HTML.
+CLINTON_STATS_HTML = """            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                <div class="bg-slate-950 border border-slate-700 rounded-xl p-4 text-center"><p class="text-2xl font-black text-tactical-accent">10,466</p><p class="text-xs text-tactical-muted uppercase tracking-wide mt-1">Population (July 2025 est.)</p></div>
+                <div class="bg-slate-950 border border-slate-700 rounded-xl p-4 text-center"><p class="text-2xl font-black text-tactical-accent">+4.3%</p><p class="text-xs text-tactical-muted uppercase tracking-wide mt-1">Growth since 2020 Census</p></div>
+                <div class="bg-slate-950 border border-slate-700 rounded-xl p-4 text-center"><p class="text-2xl font-black text-tactical-accent">$225,000</p><p class="text-xs text-tactical-muted uppercase tracking-wide mt-1">Median home value</p></div>
+                <div class="bg-slate-950 border border-slate-700 rounded-xl p-4 text-center"><p class="text-2xl font-black text-tactical-accent">63.0%</p><p class="text-xs text-tactical-muted uppercase tracking-wide mt-1">Homes owner-occupied</p></div>
+            </div>"""
+
+# Karns at-a-glance stat cards (hand-added to the committed page; kept here
+# so regeneration reproduces them). Rendered raw like COST_TABLE_HTML.
+KARNS_STATS_HTML = """            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                <div class="bg-slate-950 border border-slate-700 rounded-xl p-4 text-center"><p class="text-2xl font-black text-tactical-accent">3,536</p><p class="text-xs text-tactical-muted uppercase tracking-wide mt-1">Population (2020 Census)</p></div>
+                <div class="bg-slate-950 border border-slate-700 rounded-xl p-4 text-center"><p class="text-2xl font-black text-tactical-accent">77.4%</p><p class="text-xs text-tactical-muted uppercase tracking-wide mt-1">Homes owner-occupied</p></div>
+                <div class="bg-slate-950 border border-slate-700 rounded-xl p-4 text-center"><p class="text-2xl font-black text-tactical-accent">$328,600</p><p class="text-xs text-tactical-muted uppercase tracking-wide mt-1">Median home value</p></div>
+                <div class="bg-slate-950 border border-slate-700 rounded-xl p-4 text-center"><p class="text-2xl font-black text-tactical-accent">$100,043</p><p class="text-xs text-tactical-muted uppercase tracking-wide mt-1">Median household income</p></div>
+            </div>"""
+
+# Lenoir City at-a-glance stat cards (hand-added to the committed page; kept here
+# so regeneration reproduces them). Rendered raw like COST_TABLE_HTML.
+LENOIR_CITY_STATS_HTML = """            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                <div class="bg-slate-950 border border-slate-700 rounded-xl p-4 text-center"><p class="text-2xl font-black text-tactical-accent">12,530</p><p class="text-xs text-tactical-muted uppercase tracking-wide mt-1">Population (July 2025 est.)</p></div>
+                <div class="bg-slate-950 border border-slate-700 rounded-xl p-4 text-center"><p class="text-2xl font-black text-tactical-accent">+24.2%</p><p class="text-xs text-tactical-muted uppercase tracking-wide mt-1">Growth since 2020 Census</p></div>
+                <div class="bg-slate-950 border border-slate-700 rounded-xl p-4 text-center"><p class="text-2xl font-black text-tactical-accent">$252,400</p><p class="text-xs text-tactical-muted uppercase tracking-wide mt-1">Median home value</p></div>
+                <div class="bg-slate-950 border border-slate-700 rounded-xl p-4 text-center"><p class="text-2xl font-black text-tactical-accent">63.7%</p><p class="text-xs text-tactical-muted uppercase tracking-wide mt-1">Homes owner-occupied</p></div>
+            </div>"""
+
+# Powell at-a-glance stat cards (hand-added to the committed page; kept here
+# so regeneration reproduces them). Rendered raw like COST_TABLE_HTML.
+POWELL_STATS_HTML = """            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                <div class="bg-slate-950 border border-slate-700 rounded-xl p-4 text-center"><p class="text-2xl font-black text-tactical-accent">13,802</p><p class="text-xs text-tactical-muted uppercase tracking-wide mt-1">Population (2020 Census)</p></div>
+                <div class="bg-slate-950 border border-slate-700 rounded-xl p-4 text-center"><p class="text-2xl font-black text-tactical-accent">78.9%</p><p class="text-xs text-tactical-muted uppercase tracking-wide mt-1">Homes owner-occupied</p></div>
+                <div class="bg-slate-950 border border-slate-700 rounded-xl p-4 text-center"><p class="text-2xl font-black text-tactical-accent">$299,400</p><p class="text-xs text-tactical-muted uppercase tracking-wide mt-1">Median home value</p></div>
+                <div class="bg-slate-950 border border-slate-700 rounded-xl p-4 text-center"><p class="text-2xl font-black text-tactical-accent">$82,434</p><p class="text-xs text-tactical-muted uppercase tracking-wide mt-1">Median household income</p></div>
+            </div>"""
+
+# Bearden at-a-glance stat cards (hand-added to the committed page; kept here
+# so regeneration reproduces them). Rendered raw like COST_TABLE_HTML.
+BEARDEN_STATS_HTML = """            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                <div class="bg-slate-950 border border-slate-700 rounded-xl p-4 text-center"><p class="text-2xl font-black text-tactical-accent">202,021</p><p class="text-xs text-tactical-muted uppercase tracking-wide mt-1">Population (July 2025 est.)</p></div>
+                <div class="bg-slate-950 border border-slate-700 rounded-xl p-4 text-center"><p class="text-2xl font-black text-tactical-accent">46.6%</p><p class="text-xs text-tactical-muted uppercase tracking-wide mt-1">Homes owner-occupied</p></div>
+                <div class="bg-slate-950 border border-slate-700 rounded-xl p-4 text-center"><p class="text-2xl font-black text-tactical-accent">$239,700</p><p class="text-xs text-tactical-muted uppercase tracking-wide mt-1">Median home value</p></div>
+                <div class="bg-slate-950 border border-slate-700 rounded-xl p-4 text-center"><p class="text-2xl font-black text-tactical-accent">$54,039</p><p class="text-xs text-tactical-muted uppercase tracking-wide mt-1">Median household income</p></div>
+            </div>"""
+
+# UT Campus at-a-glance stat cards (hand-added to the committed page; kept here
+# so regeneration reproduces them). Rendered raw like COST_TABLE_HTML.
+UT_CAMPUS_STATS_HTML = """            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                <div class="bg-slate-950 border border-slate-700 rounded-xl p-4 text-center"><p class="text-2xl font-black text-tactical-accent">40,421</p><p class="text-xs text-tactical-muted uppercase tracking-wide mt-1">Total enrollment (fall 2025)</p></div>
+                <div class="bg-slate-950 border border-slate-700 rounded-xl p-4 text-center"><p class="text-2xl font-black text-tactical-accent">9,100</p><p class="text-xs text-tactical-muted uppercase tracking-wide mt-1">Students in residence halls</p></div>
+                <div class="bg-slate-950 border border-slate-700 rounded-xl p-4 text-center"><p class="text-2xl font-black text-tactical-accent">7,143</p><p class="text-xs text-tactical-muted uppercase tracking-wide mt-1">New first-year students</p></div>
+                <div class="bg-slate-950 border border-slate-700 rounded-xl p-4 text-center"><p class="text-2xl font-black text-tactical-accent">32,041</p><p class="text-xs text-tactical-muted uppercase tracking-wide mt-1">Undergraduate students</p></div>
+            </div>"""
+
+# Sevierville at-a-glance stat cards (hand-added to the committed page; kept here
+# so regeneration reproduces them). Rendered raw like COST_TABLE_HTML.
+SEVIERVILLE_STATS_HTML = """            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                <div class="bg-slate-950 border border-slate-700 rounded-xl p-4 text-center"><p class="text-2xl font-black text-tactical-accent">19,010</p><p class="text-xs text-tactical-muted uppercase tracking-wide mt-1">Population (July 2025 est.)</p></div>
+                <div class="bg-slate-950 border border-slate-700 rounded-xl p-4 text-center"><p class="text-2xl font-black text-tactical-accent">50.6%</p><p class="text-xs text-tactical-muted uppercase tracking-wide mt-1">Homes owner-occupied</p></div>
+                <div class="bg-slate-950 border border-slate-700 rounded-xl p-4 text-center"><p class="text-2xl font-black text-tactical-accent">$289,600</p><p class="text-xs text-tactical-muted uppercase tracking-wide mt-1">Median home value</p></div>
+                <div class="bg-slate-950 border border-slate-700 rounded-xl p-4 text-center"><p class="text-2xl font-black text-tactical-accent">$52,421</p><p class="text-xs text-tactical-muted uppercase tracking-wide mt-1">Median household income</p></div>
+            </div>"""
+
 PAGES = [
 {
  "slug": "local-moving",
@@ -371,11 +453,11 @@ PAGES = [
 },
 {
  "slug": "movers-maryville-tn",
- "title": "Movers in Maryville, TN | Angry Ducks Moving",
- "meta": "Movers in Maryville, TN — full-service moves, labor-only help, and packing from Angry Ducks Moving, serving Maryville, Alcoa & Blount County. Call (865) 936-3891.",
+ "title": "Furniture Movers in Maryville, TN | Angry Ducks Moving",
+ "meta": "Furniture movers in Maryville, TN — single pieces to full households, plus full-service moves, labor-only help, and packing from Angry Ducks Moving, serving Maryville, Alcoa & Blount County. Call (865) 936-3891.",
  "canonical": BASE + "/movers-maryville-tn/",
  "crumb": "Movers in Maryville",
- "h1": "Movers in Maryville, TN",
+ "h1": "Furniture Movers in Maryville, TN",
  "area_served": "Maryville, TN",
  "intro": "Maryville and Alcoa keep growing, and we're the Knoxville movers Blount County calls when the job needs doing right. Angry Ducks Moving serves Maryville with full-service residential moves, labor-only loading help for rental trucks and PODS, packing services, and furniture assembly — from historic homes near Maryville College to new builds on the south side.",
  "sections": [
@@ -417,7 +499,7 @@ PAGES = [
 {
  "slug": "movers-seymour-tn",
  "title": "Furniture Movers in Seymour, TN | Angry Ducks Moving",
- "meta": "Furniture movers in Seymour, TN — single pieces to full households, plus full-service moves, labor-only help & packing from Angry Ducks Moving, serving Seymour, South Knoxville & Sevier County. Call (865) 936-3891.",
+ "meta": "Furniture movers in Seymour, TN — single pieces, full households, and furniture removal, plus full-service moves, labor-only help & packing from Angry Ducks Moving, serving Seymour, South Knoxville & Sevier County. Call (865) 936-3891.",
  "canonical": BASE + "/movers-seymour-tn/",
  "crumb": "Movers in Seymour",
  "h1": "Furniture Movers in Seymour, TN",
@@ -436,7 +518,12 @@ PAGES = [
   ("Labor-Only Help and Straightforward Pricing", [
    "Seymour is a do-it-yourself kind of community, and labor-only help is one of our most-booked job types here. Rent the truck or container — U-Haul, Penske, PODS, U-Box — and we'll load it the way professionals do: heavy furniture as the base layer, boxes stacked by weight, everything strapped and padded so the drive survives the trip across town or across the state.",
    "Standard Angry Ducks rates apply: 2 movers + truck $140/hr, 3 movers $195/hr, 4 movers $250/hr plus a one-hour service fee; labor-only crews from $100/hr with a two-hour minimum. Licensed and insured, open Monday–Saturday 7 AM–8 PM, closed Sundays. Call (865) 936-3891 for a straight answer on crew size and timing, or get an instant quote from Sarge on our homepage."]),
+  ("Seymour Moving Cost by Home Size", [
+   "Most Seymour moves land in the two- and three-bedroom rows — families trading a Knoxville lot for county space, or new-home buyers moving into the subdivisions filling in off Boyds Creek and Chapman Highway. A bigger crew costs more per hour, but on a full house with a long gravel carry, a hillside driveway, and a closing date that will not move, it usually finishes the same day instead of bleeding into a second — and the total time on the clock is what decides your bill.",
+   COST_TABLE_HTML,
+   "Typical hours are a guide, not a quote — stairs, long gravel carries, narrow doorways, and how much is packed and ready move the clock either way. Your total is the crew's hourly rate times the actual hours on the clock, plus the one-hour service fee covering the truck, fuel, pads, and equipment, billed in 15-minute increments after the first hour. Call <a href=\"tel:8659363891\" class=\"text-tactical-accent hover:underline\">(865) 936-3891</a> with your home size and addresses and we'll recommend the crew and lock in the rate before moving day."]),
   ("Seymour at a Glance", [
+   SEYMOUR_STATS_HTML,
    "Seymour is one of the fastest-growing communities on the south side of the Knoxville metro — 14,705 people in the 2020 Census, up to an estimated 16,216 in the 2020–2024 survey, roughly a 10% rise driven by the new subdivisions spreading off Boyds Creek and the Chapman Highway corridor — and the moves we see most are Knoxville families trading city lots for county space, new-home buyers moving into the subdivisions filling in toward Sevier County, and renters in the townhome and apartment communities along Chapman Highway: 77.5% of homes here are owner-occupied, the median home value is $308,100, the median household income is $82,855, and the median gross rent is $1,515. Peak season here is May through August, when weekends book up two to three weeks out. Figures: U.S. Census Bureau QuickFacts, Seymour CDP, Tennessee (American Community Survey 2020–2024 5-year estimates)."]),
  ],
  "faqs": [
@@ -470,6 +557,7 @@ PAGES = [
    "Sevier County is a do-it-yourself kind of place, and labor-only help is one of our most-booked job types here. Rent the truck or container — U-Haul, Penske, PODS, U-Box — and we'll load it the way professionals do: heavy furniture as the base layer, boxes stacked by weight, everything strapped and padded so the drive survives the trip across town or across the state.",
    "Standard Angry Ducks rates apply: 2 movers + truck $140/hr, 3 movers $195/hr, 4 movers $250/hr plus a one-hour service fee; labor-only crews from $100/hr with a two-hour minimum. Licensed and insured, open Monday–Saturday 7 AM–8 PM, closed Sundays. Call (865) 936-3891 for a straight answer on crew size and timing, or get an instant quote from Sarge on our homepage."]),
   ("Sevierville at a Glance", [
+   SEVIERVILLE_STATS_HTML,
    "Sevierville keeps growing — up from 17,889 people in the 2020 Census to an estimated 19,010 in July 2025 — and the growth is a mix of new subdivisions along the Parkway and Highway 66, families moving in for the tourism and hospitality jobs, and Knoxville commuters trading city prices for Sevier County space: about half of homes here are owner-occupied (50.6%), the median home value is $289,600, the median household income is $52,421, and the median gross rent is $1,081. The moves we see most are families upsizing into the new subdivisions, cabin owners and short-term-rental hosts moving furniture up the foothills roads, and renters moving between Sevierville, Pigeon Forge, and Knoxville. Peak season here is May through August, when weekends book up two to three weeks out. Figures: U.S. Census Bureau QuickFacts, Sevierville city, Tennessee (American Community Survey 2020–2024 5-year estimates)."]),
  ],
  "faqs": [
@@ -484,7 +572,7 @@ PAGES = [
 {
  "slug": "movers-oak-ridge-tn",
  "title": "Furniture Movers in Oak Ridge, TN | Angry Ducks Moving",
- "meta": "Furniture movers in Oak Ridge, TN — single pieces to full households, plus full-service moves and labor-only help from Angry Ducks Moving. Call (865) 936-3891.",
+ "meta": "Furniture movers in Oak Ridge, TN — single pieces, full households, and furniture removal, plus full-service moves and labor-only help from Angry Ducks Moving. Call (865) 936-3891.",
  "canonical": BASE + "/movers-oak-ridge-tn/",
  "crumb": "Movers in Oak Ridge",
  "h1": "Furniture Movers in Oak Ridge, TN",
@@ -500,10 +588,17 @@ PAGES = [
   ("Labor-Only and Container Loads", [
    "Moving yourself with a U-Box, PODS, or rental truck? Our labor-only crews load Oak Ridge homes correctly — weight distributed, everything strapped, fragiles protected — so your DIY move survives the interstate. Two movers at $100/hr, two-hour minimum, pads and dollies included on local work.",
    "We're licensed and insured, open Monday–Saturday 7 AM–8 PM. Call (865) 936-3891 for a straight answer on timing and crew size, or get an instant quote from Sarge on our homepage."]),
+  ("Oak Ridge Moving Cost by Home Size", [
+   "Most Oak Ridge moves land in the two- and three-bedroom rows — lab and plant families moving into mid-century ranches and split-levels, or out of townhomes near the Turnpike and the alphabet streets. A bigger crew costs more per hour, but on a full house with narrow cemesto doorways, a long carry from the truck, and a start date that will not move, it usually finishes the same day instead of bleeding into a second — and the total time on the clock is what decides your bill.",
+   COST_TABLE_HTML,
+   "Typical hours are a guide, not a quote — stairs, long carries, narrow doorways, and how much is packed and ready move the clock either way. Your total is the crew's hourly rate times the actual hours on the clock, plus the one-hour service fee covering the truck, fuel, pads, and equipment, billed in 15-minute increments after the first hour. Call <a href=\"tel:8659363891\" class=\"text-tactical-accent hover:underline\">(865) 936-3891</a> with your home size and addresses and we'll recommend the crew and lock in the rate before moving day."]),
   ("Oak Ridge Neighborhoods, Routes, and Moving-Day Logistics", [
    "Oak Ridge isn't one kind of move — it's a dozen. Woodland's winding streets and steep driveways, the East Village and West Village townhome rows, the mid-century alphabet streets off the Turnpike, and the newer subdivisions out toward the west end all load differently. Our crews ask which neighborhood you're in before moving day so the truck parks right and the carry is planned, not discovered.",
    "Getting here is part of the job too. Most Oak Ridge moves come in on Pellissippi Parkway (State Route 162) from Knoxville, State Route 62 from the north, or the Oak Ridge Turnpike through town itself — and moves between Oak Ridge and Kingston or Harriman run State Route 58. We schedule around lab traffic and school hours, and if your building sits near a DOE facility with security checkpoints, tell us at booking: we plan arrival windows around them rather than improvising at the gate.",
    "The relocation pattern is the other half of Oak Ridge: ORNL and Y-12 bring families in on start dates that don't move, and send them out just as fast. That means weekend moves, tight windows, and houses that need to be livable by Monday morning. It's the work we do most here, and it's why the crews that run Oak Ridge are the ones who keep the pace."]),
+  ("Oak Ridge at a Glance", [
+   "Oak Ridge is a city of about 35,400 people (U.S. Census Bureau estimate, July 2025), up from 31,402 in the 2020 census — still growing on lab and plant hiring. The median home value is about $270,200, roughly two-thirds of homes are owner-occupied, and median rent runs about $1,131 a month. Most of the moves we run here trace back to the same employers: Oak Ridge National Laboratory, the Y-12 National Security Complex, Methodist Medical Center, and UCOR.",
+   "That hiring calendar sets the moving calendar. Summer is peak season — weekends in May through August book up weeks ahead, so if your start date is already fixed, call early. Outside summer, same-week moves are usually possible, and winter dates often open up on short notice. Either way, call (865) 936-3891 and we'll tell you straight what's open for your date."]),
   ("Oak Ridge and Anderson County — Our Service Area", [
    "Oak Ridge is where we built our relocation-move reputation, but our crews are on the road across Anderson County regularly: Clinton, Norris, and Rocky Top are all regular stops, and we cross into Roane County for Harriman, Kingston, and Rockwood jobs too. Moving between Oak Ridge and Knoxville? We know that corridor cold.",
    "No matter which town you're in, the deal is the same: licensed and insured crews, hourly rates posted on our homepage ($140/hr for two movers plus the truck, $100/hr labor-only for two movers), and a straight answer about crew size and timing when you call (865) 936-3891."]),
@@ -514,12 +609,13 @@ PAGES = [
   ("Are you insured?", "Yes, Angry Ducks Moving is licensed and insured for residential moves across East Tennessee."),
   ("My Oak Ridge building needs a certificate of insurance. Can you provide one?", "Yes. We're a licensed and insured moving company — tell us at booking that your building or complex requires a COI and we'll arrange one before moving day."),
   ("Do you work around freight elevator reservations?", "Yes. For buildings with freight elevators or loading docks, reserve your window with the property manager — ideally a couple of weeks out — and tell us the slot when you book. We'll arrive ready to work it."),
-  ("Can you move just a few pieces of furniture in Oak Ridge?", "Yes. Single pieces and small furniture loads are a regular job for us in Oak Ridge, from one sofa or bedroom set to a full room. Our crews pad, wrap, and strap each piece, and for store pickups or deliveries across town we run a dedicated furniture delivery service."),
+  ("Can you move just a few pieces of furniture in Oak Ridge?", "Yes. Single pieces and small furniture loads are a regular job for us in Oak Ridge, from one sofa or bedroom set to a full room. Our crews pad, wrap, and strap each piece, and for store pickups or deliveries across town we run a dedicated <a href=\"/furniture-delivery/\" class=\"text-tactical-accent hover:underline\">furniture delivery service</a>."),
   ("Do I need to check with my HOA before moving in Oak Ridge?", "If you're in a newer subdivision or an HOA neighborhood, yes — check two to three weeks before moving day. Some Oak Ridge-area HOAs restrict where a moving truck can park or require a certificate of insurance from your movers, and townhome or condo buildings may have elevator reservations or freight-dock windows. We handle COIs and scheduled arrival windows routinely — just tell us the rules when you book and we'll work around them."),
   ("Do you handle relocation moves for Oak Ridge lab and plant workers?", "Yes, relocation moves are a big part of our Oak Ridge work. Start dates at the labs and plants rarely move, so we build the move around your deadline: weekend loading, same-week unpacking, and crews sized to finish in one day when the calendar demands it. Tell us your start date when you call and we'll tell you straight whether the crew you need is open."),
   ("What is tricky about moving into an older Oak Ridge home?", "Oak Ridge's older homes were not built with moving trucks in mind: low carports, narrow doorways, split-level stairs, and long carries when the truck can't get close to the door. Our crews plan truck placement before we start, pad and wrap everything that has to squeeze through a tight spot, and bring the dollies and ramps that make a long carry manageable. It is slower work than a new subdivision move, but it is work we do every week."),
   ("How much do movers cost in Oak Ridge, TN?", "Our full-service rates are $140 an hour for two movers and a truck, $195 an hour for three, and $250 an hour for four, plus a one-hour service fee. Labor-only help is $100 an hour for two movers with a two-hour minimum. Jobs are billed in 15-minute increments after the first hour, so you pay for the time we actually work."),
   ("Do you move between Oak Ridge and Knoxville?", "Yes, moves between Oak Ridge and Knoxville are a regular run for us. One crew loads in Oak Ridge and unloads in Knoxville the same day, or the other way around, at the same hourly rates. Call (865) 936-3891 and we will size the crew to the load."),
+  ("When should I book an Oak Ridge move?", "Summer is peak season in Oak Ridge, and weekends in May through August book up weeks ahead, so call early if your start date is fixed. Outside summer, same-week moves are usually possible. Call (865) 936-3891 and we'll tell you honestly what's open for your date."),
  ],
  "related": [("Local Moving", "/local-moving/"), ("Labor-Only Moving", "/labor-only-moving/"), ("Furniture Delivery", "/furniture-delivery/"), ("Movers in Farragut", "/movers-farragut-tn/"), ("Movers in Bearden", "/movers-bearden-tn/"), ("Movers in Kingston", "/movers-kingston-tn/")],
 },
@@ -543,7 +639,8 @@ PAGES = [
    "Bearden's rental market turns over hard every August. If you're a UT student or young professional bouncing between apartments, our labor-only option ($100/hr for 2 movers, 2-hour minimum) is the move: we load your U-Haul or truck in a fraction of the time, and you keep the DIY savings where they count.",
    "Need storage between leases? We load storage units tight — Tetris is a professional skill — and come back to unload when the new place is ready. Call (865) 936-3891; August books fast, but we'll always give it to you straight on availability."]),
   ("Bearden at a Glance", [
-   "Bearden is a neighborhood inside Knoxville city limits, so the figures below are for Knoxville as a whole — and they explain why Bearden moves look the way they do. Knoxville grew from 190,740 people in the 2020 Census to an estimated 202,021 in July 2025, and only 46.6% of homes are owner-occupied: the Kingston Pike corridor is rental country, apartments and condos turning over every August as UT students and young professionals shuffle between leases. The median home value is $239,700, the median household income is $54,039, and the median gross rent is $1,191. The moves we see most are apartment and condo moves along the Pike, Sequoyah Hills and West Hills house moves, and UT students loading U-Hauls for the August shuffle. Peak season here is May through August, when weekends book up two to three weeks out. Figures: U.S. Census Bureau QuickFacts, Knoxville city, Tennessee (American Community Survey 2020–2024 5-year estimates)."]),
+   BEARDEN_STATS_HTML,
+   "Bearden is a neighborhood inside Knoxville city limits, so the figures above are for Knoxville as a whole — and they explain why Bearden moves look the way they do. Knoxville grew from 190,740 people in the 2020 Census to an estimated 202,021 in July 2025, and only 46.6% of homes are owner-occupied: the Kingston Pike corridor is rental country, apartments and condos turning over every August as UT students and young professionals shuffle between leases. The median home value is $239,700, the median household income is $54,039, and the median gross rent is $1,191. The moves we see most are apartment and condo moves along the Pike, Sequoyah Hills and West Hills house moves, and UT students loading U-Hauls for the August shuffle. Peak season here is May through August, when weekends book up two to three weeks out. Figures: U.S. Census Bureau QuickFacts, Knoxville city, Tennessee (American Community Survey 2020–2024 5-year estimates)."]),
  ],
  "faqs": [
   ("Do you handle apartment buildings with elevators?", "Yes — we work with elevator reservations and building move-in rules across Bearden and West Knoxville all the time. Book the elevator window and we'll hit it."),
@@ -580,6 +677,8 @@ PAGES = [
   ("How much does it cost to move a 1-bedroom apartment in Knoxville?", "Most run 3–4 hours with a 2-mover crew at $140/hr plus a one-hour service fee. Stairs and long carries add time — we'll be honest about it when you call."),
   ("Do you handle apartments with elevators?", "Yes — we work with elevator reservations and building move-in rules across Knoxville weekly. Book your elevator window and we'll hit it."),
   ("Can you move me into a storage unit?", "Absolutely. We load storage units to maximize the space and return to unload when your new place is ready."),
+  ("How long does it take to move an apartment in Knoxville?", "A typical 1-bedroom runs 3–4 hours with a 2-mover crew; a full 2-bedroom with living-room furniture runs 4–6. Stairs, elevator windows, and long carries from the lot to the door are what move the number — ground-floor units are the fastest jobs we run."),
+  ("Should I book 2 or 3 movers for my apartment?", "A 1-bedroom or light 2-bedroom is a clean 2-mover job. Book the 3-mover crew ($195/hr) when there's a full living-room set, third-floor stairs, or an elevator window to beat — the extra hands finish the job fast enough that the total time (and the final bill) often comes out lower."),
  ],
  "related": [("Local Moving", "/local-moving/"), ("Labor-Only Moving", "/labor-only-moving/"), ("Movers in Bearden", "/movers-bearden-tn/"), ("Furniture Assembly", "/furniture-assembly/"), ("UT Campus Movers", "/movers-ut-campus-tn/")],
 },
@@ -612,8 +711,8 @@ PAGES = [
 },
 {
  "slug": "loading-unloading",
- "title": "Loading and Unloading Help in Knoxville, TN | Angry Ducks Moving",
- "meta": "Loading and unloading help in Knoxville, TN — rental trucks, PODS & containers loaded tight by Angry Ducks Moving pros. Same-day help often available. Call (865) 936-3891.",
+ "title": "Loading and Unloading in Tennessee | Knoxville Movers | Angry Ducks Moving",
+ "meta": "Loading and unloading in Tennessee — Knoxville crews load rental trucks, PODS & containers tight, and unload them room by room. Same-day help often available. Call (865) 936-3891.",
  "canonical": BASE + "/loading-unloading/",
  "crumb": "Loading & Unloading",
  "h1": "Loading and Unloading Help in Knoxville, TN",
@@ -660,12 +759,12 @@ PAGES = [
   ("Furniture Movers for Stairs, Elevators & Tight Spaces", [
    "Stairs, elevators, and tight hallways are everyday work for our furniture movers. We recently carried a sleeper sofa and a couch up the elevator to a 5th-floor downtown apartment and placed them without a scratch — pads and doorway protection go on first, every time.",
    "Downtown lofts, third-floor walk-ups, narrow Bearden hallways: tell us about the stairs and turns when you call and we'll bring the right crew and gear. Heavy pieces get dollies, straps, and a second pair of hands where the corners get tight."]),
+  ("What Furniture Moving Costs in Knoxville", [
+   "Most single-piece moves run with 2 movers plus a truck at $140/hr plus the one-hour service fee — a sofa, a dresser, a dining set. A full room or a heavy piece like a safe or a piano may need a third mover at $195/hr. The price always matches the actual work, and you get the crew size and hourly rate up front.",
+   "If you already have a truck or container, <a href=\"/labor-only-moving/\" class=\"text-tactical-accent hover:underline\">labor-only help</a> starts at $100/hr with a two-hour minimum — same crew, same care, you handle the driving. Either way, call (865) 936-3891 and tell us the piece and the stairs; we'll quote it straight."]),
   ("Home Gyms, Game Rooms & Heavy Specialty Deliveries", [
    "Functional trainers, treadmills, dumbbell racks, pinball machines — the heavy, delicate, awkward pieces a store's curbside crew won't touch. Our crews unloaded, unpacked, and placed a full weight room plus two pinball machines in a Farragut home, room by room: equipment carried in, machines set and leveled, packaging and debris hauled out. If it plugs in, bolts together, or has to survive a staircase, bring it to us.",
    "One call covers the whole job — transport, placement, and basic setup — with a crew that knows how the pieces go together. Get an honest quote up front; most specialty deliveries are done the same week you call."]),
-  ("What Furniture Moving Costs in Knoxville", [
-   "Most single-piece moves run with 2 movers plus a truck at $140/hr plus the one-hour service fee — a sofa, a dresser, a dining set. A full room or a heavy piece like a safe or a piano may need a third mover at $195/hr. The price always matches the actual work, and you get the crew size and hourly rate up front.",
-   "If you already have a truck or container, labor-only help starts at $100/hr with a two-hour minimum — same crew, same care, you handle the driving. Either way, call (865) 936-3891 and tell us the piece and the stairs; we'll quote it straight."]),
   ("How to Book", [
    "Tell us what you bought (photos or links help), where it's coming from, and where it's going — including stairs and tight turns. We'll quote the job honestly and schedule the pickup and delivery in one coordinated run.",
    "We're open Monday–Saturday 7 AM–8 PM. Call (865) 936-3891 — a human answers, and same-week delivery is the norm, not the exception."]),
@@ -675,7 +774,7 @@ PAGES = [
   ("Will you assemble what you deliver?", "That's the point. Beds, dressers, sectionals, desks — built, leveled, and placed, with packaging hauled away."),
   ("Do you deliver for interior designers?", "Yes — white-glove delivery and setup for designer clients, staged homes, and model homes, on deadline."),
   ("Do you deliver home gym equipment and arcade or pinball machines?", "Yes — treadmills, functional trainers, weight racks, and game-room pieces like pinball machines, delivered room by room, set up and leveled, with all packaging removed."),
-  ("How much does it cost to move one piece of furniture in Knoxville?", "Most single-piece moves run with 2 movers plus a truck at $140/hr plus the one-hour service fee — a sofa, a dresser, a dining set. Bigger rooms or heavy pieces may need a third mover at $195/hr. Tell us the piece and the stairs when you call and we'll quote it straight."),
+  ("How much does it cost to move one piece of furniture in Knoxville?", "Most single-piece moves run with 2 movers plus a truck at $140/hr plus the one-hour service fee — a sofa, a dresser, a dining set. Bigger rooms or heavy pieces may need a third mover at $195/hr. Tell us the piece and the stairs when you call and we’ll quote it straight."),
   ("Can you move furniture up stairs or in an elevator?", "Yes — stairs, elevators, and tight hallways are everyday work. We recently carried a sleeper sofa and a couch up the elevator to a 5th-floor downtown apartment and placed them without a scratch. Pads and doorway protection go on first, every time."),
   ("Do you move furniture inside my home, not just deliver it?", "Yes — room-to-room moves, rearranging for a remodel, and staging a home for sale are regular jobs. We pad doorways, protect floors, and place heavy pieces exactly where you want them."),
  ],
@@ -707,6 +806,7 @@ PAGES = [
    "Same rates as everywhere we serve: 2 movers + truck $140/hr, 3 movers $195/hr, 4 movers $250/hr plus a one-hour service fee; labor-only from $100/hr with a two-hour minimum. Licensed and insured, open Monday–Saturday 7 AM–8 PM.",
    "Call (865) 936-3891 for a fast, honest quote — or chat with Sarge on our homepage. Either way you get a crew recommendation and an exact hourly rate, no phone tree and no games."]),
   ("Powell at a Glance", [
+   POWELL_STATS_HTML,
    "Powell is a census-designated place in North Knox County — 13,802 people in the 2020 Census, in 4,999 households — and the moves we see most are young families upsizing into the new subdivisions off Emory Road and Beaver Creek Drive, longtime residents settling into their forever homes, and Knoxville commuters trading city lots for county space: 78.9% of homes here are owner-occupied, the median home value is $299,400, the median household income is $82,434, and the median gross rent is $1,276. Peak season here is May through August, when weekends book up two to three weeks out. Figures: U.S. Census Bureau QuickFacts, Powell CDP, Tennessee."]),
  ],
  "faqs": [
@@ -737,6 +837,7 @@ PAGES = [
    "A steady stream of our work is Knoxville families moving west for space and lake access. We run the I-40/I-75 corridor constantly, so a Knoxville-to-Lenoir City move is routine for us — loaded in the morning, unloaded by afternoon, beds reassembled before dinner.",
    "Coming from out of state into a Tellico Village villa or a Lenoir City new build? Our unpacking service — kitchen and bedrooms set up, boxes broken down and hauled away — turns a chaotic arrival into a settled home in a single day."]),
   ("Lenoir City at a Glance", [
+   LENOIR_CITY_STATS_HTML,
    "Lenoir City is growing fast — up from 10,117 people in the 2020 Census to an estimated 12,530 in July 2025, a 24.2% jump — and the growth is a mix of new builds along the Highway 321 corridor and retirees settling into Tellico Village: 63.7% of homes here are owner-occupied, the median home value is $252,400, and the median household income is about $67,259. The moves we see most are Knoxville families heading west for space and lake access, downsizing retirees moving into Village villas and condos, and new-home closings where the keys change hands and the truck needs to be there the same day. Peak season here is May through August, when weekends book up two to three weeks out. Figures: U.S. Census Bureau QuickFacts, Lenoir City city, Tennessee."]),
   ("Pricing and Booking", [
    "Standard Angry Ducks rates: 2 movers + truck $140/hr, 3 movers $195/hr, 4 movers $250/hr plus a one-hour service fee; labor-only crews from $100/hr with a two-hour minimum. Licensed and insured.",
@@ -810,6 +911,7 @@ PAGES = [
    "Alcoa Highway (US-129) is the spine of nearly every Alcoa move — north to Knoxville, south into Maryville in minutes. Hall Road and Hunt Road tie the neighborhoods together, and Pellissippi Parkway (SR-162) links Alcoa to Oak Ridge and west Knoxville without touching downtown. We schedule around morning airport-corridor traffic and school hours, and if your subdivision or complex has HOA rules about where a moving truck can park, check them a couple of weeks before moving day and tell us when you book — we work around them routinely.",
    "What an Alcoa move usually costs: most apartments and smaller homes run with two movers plus a truck at $140/hr; full houses are a three-mover job at $195/hr. Labor-only help is $100/hr for two movers with a two-hour minimum. Every job bills in 15-minute increments after the first hour, plus a one-hour service fee, so you pay for the time we actually work."]),
   ("Alcoa at a Glance", [
+   ALCOA_STATS_HTML,
    "Alcoa is Blount County's fastest-growing city — 10,978 people in the 2020 Census, up to an estimated 13,689 by July 2025, roughly a 25% jump driven by the Springbrook Farm developments and the airport corridor — and the moves we see most are Knoxville families heading south for Blount County space, new-home buyers moving into the subdivisions filling in toward the foothills, and renters in the townhome and apartment communities along Alcoa Highway: 66.6% of homes here are owner-occupied, the median home value is $277,100, the median household income is $65,714, and the median gross rent is $1,282. Peak season here is May through August, when weekends book up two to three weeks out. Figures: U.S. Census Bureau QuickFacts, Alcoa city, Tennessee (American Community Survey 2020–2024 5-year estimates)."]),
  ],
  "faqs": [
@@ -843,6 +945,7 @@ PAGES = [
    "UT move-in days run on schedules, not vibes: assigned arrival windows, designated loading zones, and dorms where the elevator line is thirty people deep. We plan around all of it — arrive in your window, work the stairs when the elevator stalls, and keep the hallway clear so your RA stays happy. If your building needs a freight elevator reservation or a loading-dock pass, book it before moving day and we'll hit the slot.",
    "Between leases? We load storage units tight — Tetris is a professional skill — and come back to unload when the new place is ready. We also do in-home moves inside student rentals: roommate swap, bedroom-to-bedroom, or getting the heavy pieces out of the basement at move-out. One call, a couple of hours, done."]),
   ("UT Campus at a Glance", [
+   UT_CAMPUS_STATS_HTML,
    "UT Knoxville enrolled 40,421 students in fall 2025 — 32,041 of them undergraduates, including 7,143 new first-years — and 9,100 moved into the residence halls, up from 8,400 the year before. More than 30,000 students come from outside Knox County, which means August is a caravan of cars, rented trucks, and U-Hauls converging on Cumberland Avenue and Fort Sanders, all inside assigned move-in windows measured in hours. The moves we see most are dorm move-ins, Fort Sanders rental-house turnovers, and student-apartment loads into storage between leases. Peak season is August, when move-in week books up one to two weeks out — but same-day and next-day openings happen all month. Figures: University of Tennessee System, fall 2025 enrollment; UT Knoxville Advisory Board minutes, September 2025."]),
  ],
  "faqs": [
@@ -873,6 +976,7 @@ PAGES = [
    "Between the packing, the heavy pieces, and the reassembly, moving day has three jobs nobody wants. We take all three: full and partial packing with proper materials, heavy-item crews for pianos, gun safes, and oversized furniture, and furniture assembly so beds, tables, and sectionals are usable the night you arrive — not leaning against a wall for a week.",
    "Farm outbuildings and workshops are common on Karns acreage — we move those too, including workbenches, tool chests, and riding-mower sheds' worth of gear. If it needs to get from the old place to the new one in one piece, it's our kind of job. Call (865) 936-3891 and describe what you've got; we'll tell you straight what crew it takes."]),
   ("Karns at a Glance", [
+   KARNS_STATS_HTML,
    "Karns is a census-designated place in northwest Knox County — 3,536 people in the 2020 Census, in 1,310 households — and the moves we see most are young families upsizing into the subdivisions off Oak Ridge Highway, longtime residents settling into acreage properties, and Knoxville commuters trading city lots for county space: 77.4% of homes here are owner-occupied, the median home value is $328,600, the median household income is $100,043, and the median gross rent is $1,765. Peak season here is May through August, when weekends book up two to three weeks out. Figures: U.S. Census Bureau, American Community Survey 2020–2024 5-year estimates, Karns CDP, Tennessee."]),
  ],
  "faqs": [
@@ -905,6 +1009,7 @@ PAGES = [
    "Want the whole thing handled? Full-service means our crew, our truck, our pads and equipment: two movers plus the truck at $140/hr, three at $195/hr, four at $250/hr, plus a one-hour service fee that covers the truck, fuel, and gear. No vague quotes — call (865) 936-3891 and we'll give you a straight answer based on your home size and distance.",
    "We're licensed and insured, and we work Monday through Saturday, 7 AM to 8 PM. Furniture assembly, partial and full packing, and heavy items like pianos and safes are all in our wheelhouse — describe what you've got and we'll tell you honestly what crew it takes."]),
   ("Clinton at a Glance", [
+   CLINTON_STATS_HTML,
    "Clinton is the Anderson County seat — a steady small city of 10,056 people in the 2020 Census, up to an estimated 10,466 in July 2025, a 4.3% gain — and the moves we see most are a mix of ORNL and Y-12 relocations, Knoxville families heading north for space and lake access, and longtime residents moving between downtown's older homes and the newer subdivisions and lake-area communities around Melton Hill Lake: 63.0% of homes here are owner-occupied, the median home value is $225,000, and the median household income is about $68,882. Peak season here is May through August, when weekends book up two to three weeks out. Figures: U.S. Census Bureau QuickFacts, Clinton city, Tennessee."]),
  ],
  "faqs": [

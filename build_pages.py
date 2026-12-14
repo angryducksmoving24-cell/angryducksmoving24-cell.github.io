@@ -503,11 +503,11 @@ PAGES = [
 },
 {
  "slug": "movers-seymour-tn",
- "title": "Furniture Movers in Seymour, TN | Angry Ducks Moving",
- "meta": "Furniture movers in Seymour, TN — single pieces, full households, and furniture removal, plus full-service moves, labor-only help & packing from Angry Ducks Moving, serving Seymour, South Knoxville & Sevier County. Call (865) 936-3891.",
+ "title": "Moving Company in Seymour, TN | Angry Ducks Moving",
+ "meta": "Moving company in Seymour, TN — Angry Ducks Moving handles full-service moves, furniture moving and removal, labor-only help & packing in Seymour, South Knoxville & Sevier County. Call (865) 936-3891.",
  "canonical": BASE + "/movers-seymour-tn/",
  "crumb": "Movers in Seymour",
- "h1": "Furniture Movers in Seymour, TN",
+ "h1": "Moving Company in Seymour, TN",
  "area_served": "Seymour, TN",
  "intro": "Seymour sits along the Chapman Highway corridor between Knoxville and the Smokies — a community of long-time farm families, new subdivisions, and commuters who want space without giving up the city. Angry Ducks Moving serves Seymour with full-service residential moves, labor-only loading help for rental trucks and containers, packing services, and furniture assembly, from the older homes off Chapman Highway to the new builds spreading toward Sevier County.",
  "sections": [
@@ -576,11 +576,11 @@ PAGES = [
 },
 {
  "slug": "movers-oak-ridge-tn",
- "title": "Furniture Movers in Oak Ridge, TN | Angry Ducks Moving",
- "meta": "Furniture movers in Oak Ridge, TN — single pieces, full households, and furniture removal, plus full-service moves and labor-only help from Angry Ducks Moving. Call (865) 936-3891.",
+ "title": "Moving Company in Oak Ridge, TN | Angry Ducks Moving",
+ "meta": "Oak Ridge moving company — Angry Ducks Moving handles full-service moves, furniture moving and removal, and labor-only help in Oak Ridge, TN. Licensed & insured. Call (865) 936-3891.",
  "canonical": BASE + "/movers-oak-ridge-tn/",
  "crumb": "Movers in Oak Ridge",
- "h1": "Furniture Movers in Oak Ridge, TN",
+ "h1": "Moving Company in Oak Ridge, TN",
  "area_served": "Oak Ridge, TN",
  "intro": "Oak Ridge runs on relocations — lab families, contractors, and professionals moving in and out on timelines that don't negotiate. Angry Ducks Moving serves Oak Ridge with full-service moves, labor-only loading help, and packing services built for tight schedules: show up on time, work fast, and get you settled without drama.",
  "sections": [
